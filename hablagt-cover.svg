@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">HablaGT</title><desc id="desc">Ilustración de una llamada telefónica atendida por un agente de voz con IA, sin datos de clientes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#302249"/><stop offset="1" stop-color="#191727"/></linearGradient><linearGradient id="purple" x2="1" y2="1"><stop stop-color="#5b1e8c"/><stop offset="1" stop-color="#8e2de2"/></linearGradient></defs>
+<rect width="960" height="420" fill="url(#bg)"/>
+<circle cx="760" cy="40" r="280" fill="#8b6cff" opacity=".08"/><circle cx="60" cy="430" r="190" fill="#8e2de2" opacity=".1"/>
+<g font-family="system-ui, sans-serif"><text x="60" y="107" fill="#c2a9f5" font-size="16" font-weight="600" letter-spacing="4">PBX · CONTACT CENTER</text><text x="58" y="174" fill="#f4f0ff" font-size="48" font-weight="650">HablaGT</text><text x="60" y="222" fill="#c9c6dd" font-size="20">Llamadas atendidas por IA de voz.</text><rect x="60" y="268" width="160" height="36" rx="18" fill="#45345f"/><text x="140" y="292" text-anchor="middle" fill="#d5c1ff" font-size="15">EN DESARROLLO</text></g>
+<circle cx="560" cy="210" r="56" fill="#2b2440" stroke="#8b6cff" stroke-width="2"/>
+<path d="M538 186h12l5 14-8 5a32 32 0 0 0 17 17l5-8 14 5v12a5 5 0 0 1-5 5c-27 0-45-18-45-45a5 5 0 0 1 5-5z" fill="none" stroke="#ccb4fa" stroke-width="3.5" stroke-linejoin="round"/>
+<g stroke="#a98bff" stroke-width="5" stroke-linecap="round"><path d="M640 210h0M660 196v28M680 180v60M700 192v36M720 170v80M740 188v44M760 200v20"/></g>
+<rect x="790" y="140" width="130" height="140" rx="22" fill="url(#purple)"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle"><text x="855" y="200" fill="#fff" font-size="30" font-weight="700">IA</text><text x="855" y="228" fill="#e6d9fa" font-size="12" letter-spacing="1">AGENTE DE VOZ</text></g>
+<g font-family="system-ui, sans-serif" fill="#9e9ab8" font-size="13" text-anchor="middle"><text x="560" y="300">Asterisk</text><text x="700" y="300">Realtime</text><text x="855" y="310">Agenda · Colas</text></g>
+</svg>

@@ -170,6 +170,12 @@
             <p>Billetera de marca blanca para cooperativas, con app Android nativa, backoffice y verificación de identidad KYC.</p>
             <span class="url"><i aria-hidden="true">↓</i>Conocer el proyecto</span></div>
         </a>
+        <a class="project" href="#hablagt">
+          <img src="hablagt-cover.svg" alt="Ilustración de HablaGT: llamada atendida por un agente de voz con IA" width="960" height="420">
+          <div class="body"><span class="project-state">En desarrollo</span><h3>HablaGT</h3>
+            <p>PBX y contact center multi-tenant en la nube, con agentes de voz con IA que atienden llamadas, agendan citas y transfieren a colas.</p>
+            <span class="url"><i aria-hidden="true">↓</i>Conocer el proyecto</span></div>
+        </a>
         <a class="project" href="https://cloudshop.gt">
           <img src="qpos-cover.jpg" alt="Quantika POS: punto de venta, inventario y tienda en línea">
           <div class="body"><h3>Quantika POS</h3>
@@ -230,6 +236,9 @@
         <div class="row"><span class="logo"><img src="wallet-mark.svg" alt=""></span>
           <div><small>Billetera para cooperativas</small><strong>QuantikaWallet</strong></div>
           <div class="meta"><span class="status dev">En desarrollo</span><span>Android, backoffice y KYC</span></div></div>
+        <div class="row"><span class="logo"><img src="hablagt-mark.svg" alt=""></span>
+          <div><small>PBX y contact center con IA</small><strong>HablaGT</strong></div>
+          <div class="meta"><span class="status dev">En desarrollo</span><span>Asterisk, agentes de voz y colas</span></div></div>
         <div class="row"><span class="logo" style="background:#4b367a" aria-hidden="true">BI</span>
           <div><small>Núcleo de identidad biométrica</small><strong>Biometric Identity Core</strong></div>
           <div class="meta"><span class="status dev">En validación</span><span>C++, prueba de vida y comparación facial</span></div></div>
@@ -255,6 +264,21 @@
         </div>
         <ul class="work-stack" aria-label="Tecnologías de QuantikaWallet"><li>Kotlin · Android</li><li>Go</li><li>React · TypeScript</li><li>C++ · ONNX Runtime</li><li>Python</li><li>SQLite</li></ul>
         <p class="work-note">Estado actual: pruebas de integración y en dispositivos. La validación biométrica con casos reales y las integraciones bancarias forman parte del trabajo pendiente para producción.</p>
+      </div>
+    </section>
+
+    <section class="block" id="hablagt" aria-labelledby="hablagt-heading">
+      <h2 id="hablagt-heading">También en desarrollo</h2>
+      <div class="project-work">
+        <div class="work-heading"><h3>HablaGT · PBX y contact center con IA</h3><span class="work-state">En desarrollo</span></div>
+        <p>Plataforma de telefonía en la nube para negocios: cada organización tiene su propia base de datos, extensiones, campañas y agentes de voz con IA. Estoy desarrollando el backend, el portal, el backoffice y el orquestador conversacional.</p>
+        <div class="work-areas">
+          <article><h4>Telefonía sobre Asterisk</h4><p>Control de llamadas por ARI y AMI, extensiones SIP, colas de contact center con presencia de agentes, grabaciones y CDR por organización.</p></article>
+          <article><h4>Agente de voz en tiempo real</h4><p>El audio de la llamada viaja por AudioSocket hasta OpenAI Realtime en dúplex completo, con detección de turnos, interrupciones y transferencia a una persona.</p></article>
+          <article><h4>Orquestador conversacional</h4><p>Flujos visuales, catálogo de intenciones y equipos de agentes con LangChain y CrewAI que consultan y agendan citas, siempre con confirmación de quien llama.</p></article>
+          <article><h4>Portal y backoffice</h4><p>Softphone en el navegador, configuración de agentes y flujos, monitoreo de ejecuciones de IA, módulos por tipo de negocio y administración de tenants.</p></article>
+        </div>
+        <ul class="work-stack" aria-label="Tecnologías de HablaGT"><li>Go · Gin</li><li>Asterisk · FreePBX</li><li>OpenAI Realtime</li><li>Python · FastAPI</li><li>LangChain · CrewAI</li><li>React · Vite</li><li>PostgreSQL</li><li>Docker</li></ul>
       </div>
     </section>
 
