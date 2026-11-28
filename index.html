@@ -13,21 +13,24 @@
   <link rel="icon" href="qpos.png">
   <style>
     :root {
-      --page: #1c1a2b; --side: #252238; --card: #2b2840; --card-2: #322e4a; --line: #3a3555;
-      --text: #ecebf5; --muted: #9e9ab8; --soft: #c9c6dd; --accent: #8b6cff; --accent-2: #a98bff;
+      --page: #ffffff; --side: #2e2158; --card: #3b2a72; --card-2: #4a378a; --line: #e4ddf6;
+      --text: #ffffff; --muted: #cfc5f2; --soft: #e6e0fb; --accent: #7c4dff; --accent-2: #d9ccff;
+      --ink: #1d1736; --ink-muted: #5d5680;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--page);
-      color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--page); color: var(--ink);
+      line-height: 1.5; -webkit-font-smoothing: antialiased; }
     a { color: inherit; text-decoration: none; }
     img { display: block; }
 
     .layout { display: grid; grid-template-columns: 300px 1fr; min-height: 100vh; max-width: 1240px; margin: 0 auto; }
 
     /* Barra lateral */
-    aside { background: var(--side); padding: 40px 28px; }
+    aside { background: var(--side); color: var(--text); padding: 40px 28px; }
+    aside .divider { border-top-color: rgba(255,255,255,.14); }
+    aside .info .ic { background: var(--card-2); }
     .sticky { position: sticky; top: 40px; }
-    .avatar { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 3px solid var(--line); }
+    .avatar { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,.25); margin: 0 auto; }
     .name { font-size: 1.6rem; font-weight: 600; margin-top: 18px; letter-spacing: -.01em; }
     .role { color: var(--accent-2); font-size: 1.2rem; font-weight: 500; margin-top: 2px; }
     .quote { margin-top: 18px; color: var(--soft); font-size: .98rem; position: relative; padding: 0 18px; }
@@ -53,12 +56,12 @@
     .block { position: relative; padding-left: 34px; padding-bottom: 40px; }
     .block::before { content: ""; position: absolute; left: 5px; top: 18px; bottom: 0; width: 1px; background: var(--line); }
     .block:last-child::before { display: none; }
-    .block > h2 { font-size: 1.15rem; font-weight: 500; margin-bottom: 18px; position: relative; }
+    .block > h2 { font-size: 1.15rem; font-weight: 600; color: var(--ink); margin-bottom: 18px; position: relative; }
     .block > h2::before { content: ""; position: absolute; left: -34px; top: 5px; width: 11px; height: 11px; border-radius: 50%;
       background: var(--accent); box-shadow: 0 0 0 4px var(--page), 0 0 0 5px var(--line); }
 
     .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .project { background: var(--card); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform .15s; }
+    .project { background: var(--card); color: var(--text); box-shadow: 0 6px 18px rgba(59,42,114,.18); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform .15s; }
     .project:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 4px; }
     .project:hover { transform: translateY(-2px); }
     .project img { width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
@@ -69,7 +72,7 @@
     .project .url i { width: 22px; height: 22px; border-radius: 50%; background: var(--card-2); display: grid; place-items: center; font-style: normal; font-size: .7rem; }
 
     .rows { display: grid; gap: 8px; }
-    .row { background: var(--card); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: center; }
+    .row { background: var(--card); color: var(--text); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: center; }
     .logo { width: 40px; height: 40px; border-radius: 10px; overflow: hidden; display: grid; place-items: center; font-weight: 700; font-size: .85rem; color: #fff; }
     .logo img { width: 100%; height: 100%; object-fit: cover; }
     .row small { color: var(--muted); font-size: .78rem; display: block; }
@@ -77,17 +80,17 @@
     .row .meta { text-align: right; font-size: .78rem; color: var(--soft); }
     .row .meta span { display: block; color: var(--muted); font-size: .72rem; margin-top: 2px; }
     .row .meta .status { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: .7rem; font-weight: 600; margin: 0; }
-    .status.live { background: #1f3b31; color: #6fe0b0; } .status.dev { background: #3a2f55; color: var(--accent-2); }
+    .status.live { background: #1f4d3d; color: #8ff0c4; } .status.dev { background: #5b46a3; color: #fff; }
 
     .skills { display: grid; gap: 10px; }
     .skill { display: grid; grid-template-columns: 130px 1fr; gap: 12px; align-items: stretch; }
-    .skill .cat { display: flex; flex-direction: column; justify-content: center; gap: 6px; font-size: .85rem; color: var(--soft); padding-left: 10px; }
-    .skill .cat i { width: 22px; height: 22px; border-radius: 50%; background: #3a2f55; color: var(--accent-2); display: grid; place-items: center; font-style: normal; font-size: .65rem; }
+    .skill .cat { display: flex; flex-direction: column; justify-content: center; gap: 6px; font-size: .85rem; color: var(--ink-muted); font-weight: 600; padding-left: 10px; }
+    .skill .cat i { width: 22px; height: 22px; border-radius: 50%; background: #ece6ff; color: var(--accent); display: grid; place-items: center; font-style: normal; font-size: .65rem; }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-    .chips span { background: var(--card); color: var(--accent-2); border-radius: 8px; padding: 10px 14px; font-size: .84rem; line-height: 1.3; display: grid; place-items: center; text-align: center; }
+    .chips span { background: var(--card); color: #fff; border-radius: 8px; padding: 10px 14px; font-size: .84rem; line-height: 1.3; display: grid; place-items: center; text-align: center; }
 
     .focus { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .focus article { background: var(--card); border-radius: 10px; padding: 16px; }
+    .focus article { background: var(--card); color: var(--text); border-radius: 10px; padding: 16px; }
     .focus .head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: .78rem; color: var(--soft); }
     .focus .head i { width: 32px; height: 32px; border-radius: 8px; background: var(--card-2); display: grid; place-items: center; font-style: normal; font-size: 1rem; }
     .focus h3 { font-size: .92rem; font-weight: 500; }
@@ -206,7 +209,7 @@
           <div><small>Fundador y desarrollador</small><strong>Quantika POS</strong></div>
           <div class="meta"><span class="status live">En producción</span><span>cloudshop.gt</span></div></div>
         <div class="row"><span class="logo"><img src="resty.png" alt=""></span>
-          <div><small>Fundador y desarrollador</small><strong>RestyTap</strong></div>
+          <div><small>Cofundador y desarrollador</small><strong>RestyTap</strong></div>
           <div class="meta"><span class="status live">En producción</span><span>restytap.com</span></div></div>
         <div class="row"><span class="logo"><img src="medica.png" alt=""></span>
           <div><small>Fundador y desarrollador</small><strong>Médica GT</strong></div>
@@ -221,7 +224,7 @@
           <div><small>Billetera para cooperativas</small><strong>QuantikaWallet</strong></div>
           <div class="meta"><span class="status dev">En desarrollo</span><span>Android, backoffice y KYC biométrico</span></div></div>
         <div class="row"><span class="logo"><img src="hablagt-mark.svg" alt=""></span>
-          <div><small>PBX y contact center con IA</small><strong>HablaGT</strong></div>
+          <div><small>Cofundador · PBX y contact center con IA</small><strong>HablaGT</strong></div>
           <div class="meta"><span class="status dev">En desarrollo</span><span>Asterisk, agentes de voz y colas</span></div></div>
         <div class="row"><span class="logo"><img src="erp.png" alt=""></span>
           <div><small>Contabilidad</small><strong>Quantika ERP</strong></div>
