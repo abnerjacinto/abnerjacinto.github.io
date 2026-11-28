@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Abner Jacinto · Arquitecto de soluciones backend y fundador de Quantika</title>
-  <meta name="description" content="Abner Jacinto, arquitecto de soluciones backend y fundador de Quantika. Software en la nube para negocios de Guatemala: Quantika POS, Médica GT y ARKA.gt.">
+  <meta name="description" content="Abner Jacinto, arquitecto de soluciones backend y fundador de Quantika. Software en la nube para negocios de Guatemala: Quantika POS, Médica GT y ARKA.gt. Desarrollo de QuantikaWallet y verificación de identidad biométrica.">
   <meta property="og:title" content="Abner Jacinto · Fundador de Quantika">
-  <meta property="og:description" content="Software en la nube para negocios de Guatemala: punto de venta, inventario y FEL, software para clínicas y directorio de negocios.">
+  <meta property="og:description" content="Productos de Quantika: punto de venta, software para clínicas y directorio de negocios. En desarrollo: QuantikaWallet con KYC y núcleo biométrico C++.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://abnerjacinto.github.io/">
   <meta property="og:image" content="https://abnerjacinto.github.io/qpos-cover.jpg">
@@ -57,16 +57,30 @@
     .block > h2::before { content: ""; position: absolute; left: -34px; top: 5px; width: 11px; height: 11px; border-radius: 50%;
       background: var(--accent); box-shadow: 0 0 0 4px var(--page), 0 0 0 5px var(--line); }
 
-    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .project { background: var(--card); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform .15s; }
+    .project .project-state { align-self: flex-start; color: var(--accent-2); background: var(--card-2); padding: 3px 9px; border-radius: 999px; font-size: .7rem; font-weight: 600; }
+    .project:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 4px; }
     .project:hover { transform: translateY(-2px); }
-    .project img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
+    .project img { width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
     .project .body { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
     .project h3 { font-size: .98rem; font-weight: 500; }
     .project p { color: var(--muted); font-size: .84rem; }
     .project .url { margin-top: auto; padding-top: 8px; display: flex; align-items: center; gap: 8px; color: var(--accent-2); font-size: .88rem; }
     .project .url i { width: 22px; height: 22px; border-radius: 50%; background: var(--card-2); display: grid; place-items: center; font-style: normal; font-size: .7rem; }
 
+    .project-work { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
+    .project-work > p { color: var(--soft); font-size: .9rem; margin-top: 12px; }
+    .project-work h3 { font-size: 1.1rem; font-weight: 600; }
+    .work-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .work-state { background: #3a2f55; color: var(--accent-2); border-radius: 999px; padding: 4px 10px; font-size: .74rem; }
+    .work-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; margin-top: 20px; }
+    .work-areas article { border-radius: 10px; padding: 16px; background: var(--page); }
+    .work-areas h4 { font-size: .9rem; font-weight: 600; color: var(--text); }
+    .work-areas p { color: var(--soft); font-size: .83rem; margin-top: 8px; }
+    .work-stack { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; list-style: none; }
+    .work-stack li { background: var(--card-2); color: var(--accent-2); border-radius: 6px; padding: 5px 9px; font-size: .75rem; }
+    .project-work .work-note { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 18px; }
     .rows { display: grid; gap: 8px; }
     .row { background: var(--card); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: center; }
     .logo { width: 40px; height: 40px; border-radius: 10px; overflow: hidden; display: grid; place-items: center; font-weight: 700; font-size: .85rem; color: #fff; }
@@ -92,6 +106,9 @@
     .focus h3 { font-size: .92rem; font-weight: 500; }
     .focus p { color: var(--muted); font-size: .78rem; margin-top: 2px; }
 
+    @media (max-width: 560px) {
+      .projects { grid-template-columns: 1fr; }
+    }
     @media (max-width: 860px) {
       .layout { grid-template-columns: 1fr; }
       .sticky { position: static; }
@@ -147,6 +164,12 @@
     <section class="block">
       <h2>Últimos proyectos</h2>
       <div class="projects">
+        <a class="project" href="#quantika-wallet">
+          <img src="wallet-cover.svg" alt="Ilustración de QuantikaWallet: billetera móvil y verificación de identidad" width="960" height="420">
+          <div class="body"><span class="project-state">En desarrollo</span><h3>QuantikaWallet</h3>
+            <p>Billetera de marca blanca para cooperativas, con app Android nativa, backoffice y verificación de identidad KYC.</p>
+            <span class="url"><i aria-hidden="true">↓</i>Conocer el proyecto</span></div>
+        </a>
         <a class="project" href="https://cloudshop.gt">
           <img src="qpos-cover.jpg" alt="Quantika POS: punto de venta, inventario y tienda en línea">
           <div class="body"><h3>Quantika POS</h3>
@@ -204,6 +227,12 @@
         <div class="row"><span class="logo"><img src="bo.png" alt=""></span>
           <div><small>Plataforma interna</small><strong>Backoffice SaaS</strong></div>
           <div class="meta"><span class="status live">En producción</span><span>Tenants, cobros y Meta Ads</span></div></div>
+        <div class="row"><span class="logo"><img src="wallet-mark.svg" alt=""></span>
+          <div><small>Billetera para cooperativas</small><strong>QuantikaWallet</strong></div>
+          <div class="meta"><span class="status dev">En desarrollo</span><span>Android, backoffice y KYC</span></div></div>
+        <div class="row"><span class="logo" style="background:#4b367a" aria-hidden="true">BI</span>
+          <div><small>Núcleo de identidad biométrica</small><strong>Biometric Identity Core</strong></div>
+          <div class="meta"><span class="status dev">En validación</span><span>C++, prueba de vida y comparación facial</span></div></div>
         <div class="row"><span class="logo"><img src="erp.png" alt=""></span>
           <div><small>Contabilidad</small><strong>Quantika ERP</strong></div>
           <div class="meta"><span class="status dev">En desarrollo</span><span>Contabilidad, tesorería y nómina</span></div></div>
@@ -213,19 +242,37 @@
       </div>
     </section>
 
+    <section class="block" id="quantika-wallet" aria-labelledby="wallet-heading">
+      <h2 id="wallet-heading">En qué estoy trabajando</h2>
+      <div class="project-work">
+        <div class="work-heading"><h3>QuantikaWallet · Identidad y operación</h3><span class="work-state">En desarrollo y validación</span></div>
+        <p>Billetera digital de marca blanca para cooperativas, con una instalación independiente por organización. Estoy desarrollando la app Android nativa, el backend y las herramientas de administración como una misma plataforma.</p>
+        <div class="work-areas">
+          <article><h4>Wallet Android</h4><p>Registro por correo, cuentas, transferencias y solicitudes de dinero. La verificación de identidad guía al usuario por DPI frente y reverso, selfie, prueba de vida y envío a revisión, con progreso y confirmación de cada captura.</p></article>
+          <article><h4>Backoffice operativo</h4><p>Expedientes de identidad, revisión de evidencia, roles y permisos, límites de transferencias y autorizaciones. Cada cooperativa puede personalizar la marca y consultar la auditoría de su instalación.</p></article>
+          <article id="identidad-biometrica"><h4>Núcleo biométrico C++</h4><p>Integración de Biometric Identity Core para detección de documentos, comparación facial y prueba de vida pasiva. El servidor evalúa las imágenes originales; la resolución administrativa es una etapa separada.</p></article>
+          <article><h4>Seguridad y trazabilidad</h4><p>Evidencia cifrada con AES-256-GCM, sesiones de captura vinculadas al usuario y acceso por permisos. Logs correlacionados entre la app y el servidor para seguir la recepción, evaluación y revisión de cada captura.</p></article>
+        </div>
+        <ul class="work-stack" aria-label="Tecnologías de QuantikaWallet"><li>Kotlin · Android</li><li>Go</li><li>React · TypeScript</li><li>C++ · ONNX Runtime</li><li>Python</li><li>SQLite</li></ul>
+        <p class="work-note">Estado actual: pruebas de integración y en dispositivos. La validación biométrica con casos reales y las integraciones bancarias forman parte del trabajo pendiente para producción.</p>
+      </div>
+    </section>
+
     <section class="block" id="skills">
       <h2>Skills</h2>
       <div class="skills">
         <div class="skill"><div class="cat"><i>◇</i>Arquitectura</div>
           <div class="chips"><span>DDD · TDD · C4</span><span>Clean Architecture</span><span>Microservicios</span><span>Event-Driven<br>Event-Sourcing</span><span>CQRS · Mediator<br>SAGA</span><span>API Gateway · BFF</span></div></div>
         <div class="skill"><div class="cat"><i>⚙</i>Backend</div>
-          <div class="chips"><span>.NET Core / C#</span><span>Node.js · NestJS</span><span>Go</span><span>Kotlin</span><span>Spring Boot</span><span>Python</span></div></div>
+          <div class="chips"><span>.NET Core / C#</span><span>Node.js · NestJS</span><span>Go</span><span>C++</span><span>Kotlin</span><span>Spring Boot</span><span>Python</span></div></div>
         <div class="skill"><div class="cat"><i>&lt;/&gt;</i>Frontend y móvil</div>
-          <div class="chips"><span>Angular</span><span>React</span><span>TypeScript</span><span>Flutter · Dart</span><span>React Native</span><span>Xamarin · Ionic</span></div></div>
+          <div class="chips"><span>Angular</span><span>React</span><span>TypeScript</span><span>Flutter · Dart</span><span>React Native</span><span>Android nativo · Kotlin</span><span>Xamarin · Ionic</span></div></div>
         <div class="skill"><div class="cat"><i>▣</i>Datos y mensajería</div>
-          <div class="chips"><span>PostgreSQL</span><span>SQL Server</span><span>MySQL</span><span>Oracle</span><span>Kafka</span><span>RabbitMQ</span></div></div>
+          <div class="chips"><span>PostgreSQL</span><span>SQLite</span><span>SQL Server</span><span>MySQL</span><span>Oracle</span><span>Kafka</span><span>RabbitMQ</span></div></div>
         <div class="skill"><div class="cat"><i>☁</i>DevOps</div>
           <div class="chips"><span>Kubernetes · AKS</span><span>Docker</span><span>GitHub Actions<br>CI/CD</span><span>OpenTelemetry</span><span>OpenAPI · Swagger</span></div></div>
+        <div class="skill"><div class="cat"><i aria-hidden="true">◎</i>Seguridad e identidad</div>
+          <div class="chips"><span>KYC · Biometría</span><span>ONNX Runtime</span><span>Evidencia cifrada</span><span>Roles y permisos</span><span>Auditoría</span></div></div>
         <div class="skill"><div class="cat"><i>⇄</i>Integraciones</div>
           <div class="chips"><span>FEL (SAT)</span><span>WhatsApp</span><span>Meta Ads y Pixel</span><span>Firebase Push</span></div></div>
       </div>
