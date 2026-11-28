@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abner Jacinto · Desarrollador full-stack y fundador de Quantika</title>
+  <meta name="description" content="Abner Jacinto, desarrollador full-stack y fundador de Quantika. Software en la nube para negocios de Guatemala: Quantika POS y Médica GT.">
+  <meta property="og:title" content="Abner Jacinto · Fundador de Quantika">
+  <meta property="og:description" content="Software en la nube para negocios de Guatemala: punto de venta, inventario, FEL, tienda en línea y software para clínicas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abnerjacinto.github.io/">
+  <link rel="icon" href="qpos.png">
+  <style>
+    :root {
+      --bg: #0f0d1a; --surface: #181528; --surface-2: #211d36; --border: #2e2850;
+      --text: #ecebf5; --muted: #a7a3c2; --accent: #7c5cff; --accent-2: #b98cff;
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7f6fc; --surface: #ffffff; --surface-2: #f0edfb; --border: #e3def5;
+        --text: #1b1830; --muted: #5d5878; --accent: #5b3fd9; --accent-2: #8a5cf6; }
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg);
+      color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 24px 0; }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 700; letter-spacing: -.01em; text-decoration: none; }
+    nav { display: flex; gap: 20px; font-size: .95rem; }
+    nav a { text-decoration: none; color: var(--muted); }
+    nav a:hover { color: var(--text); }
+
+    .hero { padding: 72px 0 56px; }
+    .eyebrow { color: var(--accent-2); font-weight: 600; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.1; letter-spacing: -.03em; margin: 12px 0 20px; max-width: 16ch; }
+    h1 span { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 60ch; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+      font-weight: 600; text-decoration: none; border: 1px solid var(--border); transition: transform .15s, border-color .15s; }
+    .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    section { padding: 48px 0; }
+    h2 { font-size: 1.6rem; letter-spacing: -.02em; margin-bottom: 8px; }
+    .section-intro { color: var(--muted); margin-bottom: 28px; max-width: 60ch; }
+
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px;
+      display: flex; flex-direction: column; gap: 12px; }
+    .card h3 { font-size: 1.2rem; display: flex; align-items: center; gap: 10px; }
+    .card h3 img { width: 32px; height: 32px; border-radius: 8px; }
+    .card p { color: var(--muted); }
+    .card ul { color: var(--muted); padding-left: 18px; font-size: .95rem; }
+    .card .link { margin-top: auto; font-weight: 600; color: var(--accent-2); text-decoration: none; }
+    .card .link:hover { text-decoration: underline; }
+    .tag { display: inline-block; font-size: .75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+      background: var(--surface-2); color: var(--accent-2); width: fit-content; }
+
+    .stack { display: flex; flex-wrap: wrap; gap: 10px; }
+    .stack span { background: var(--surface); border: 1px solid var(--border); padding: 8px 14px; border-radius: 10px; font-size: .95rem; }
+
+    .focus { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .focus div { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; }
+    .focus strong { display: block; margin-bottom: 4px; }
+    .focus p { color: var(--muted); font-size: .95rem; }
+
+    footer { border-top: 1px solid var(--border); padding: 32px 0 48px; color: var(--muted); font-size: .9rem; margin-top: 24px; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+    footer nav { flex-wrap: wrap; }
+    @media (max-width: 600px) { header nav { display: none; } .hero { padding-top: 40px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#">Abner Jacinto</a>
+      <nav aria-label="Secciones">
+        <a href="#productos">Productos</a>
+        <a href="#stack">Stack</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Desarrollador full-stack · Guatemala</p>
+        <h1>Software en la nube para <span>negocios que crecen</span></h1>
+        <p class="lead">Soy Abner Jacinto, fundador de Quantika. Diseño y construyo plataformas SaaS para que comercios y clínicas de Guatemala vendan, facturen y atiendan a sus clientes desde un solo sistema.</p>
+        <div class="actions">
+          <a class="btn primary" href="#productos">Ver productos</a>
+          <a class="btn" href="https://github.com/abnerjacinto">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/company/quantikapos/">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos">
+      <div class="wrap">
+        <h2>Productos</h2>
+        <p class="section-intro">Plataformas en producción que usan negocios reales todos los días.</p>
+        <div class="grid">
+          <article class="card">
+            <span class="tag">Retail · E-commerce</span>
+            <h3><img src="qpos.png" alt="">Quantika POS</h3>
+            <p>Punto de venta en la nube con inventario, facturación electrónica y tienda en línea para cada negocio.</p>
+            <ul>
+              <li>Ventas, caja y multi-sucursal</li>
+              <li>Facturación electrónica FEL (SAT)</li>
+              <li>Tienda en línea conectada al inventario</li>
+              <li>Créditos, pedidos y comprobantes de pago</li>
+            </ul>
+            <a class="link" href="https://cloudshop.gt">cloudshop.gt →</a>
+          </article>
+          <article class="card">
+            <span class="tag">Salud</span>
+            <h3>Médica GT</h3>
+            <p>Software para clínicas que organiza citas, expedientes clínicos y cobros.</p>
+            <ul>
+              <li>Agenda y recordatorios de citas</li>
+              <li>Expediente clínico por paciente</li>
+              <li>Odontología, pediatría y estética</li>
+            </ul>
+            <a class="link" href="https://medica.gt">medica.gt →</a>
+          </article>
+          <article class="card">
+            <span class="tag">Plataforma</span>
+            <h3>Backoffice SaaS</h3>
+            <p>Centro de operación de todos los productos: tenants, planes, suscripciones, cobros recurrentes y campañas de Meta Ads con métricas por marca.</p>
+            <ul>
+              <li>Alta y administración de clientes</li>
+              <li>Facturación y control de pagos</li>
+              <li>Marketing con datos de Meta</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>En qué trabajo</h2>
+        <p class="section-intro">Los problemas técnicos que más disfruto resolver.</p>
+        <div class="focus">
+          <div><strong>SaaS multi-tenant</strong><p>Una base de datos por cliente, migraciones por tenant y despliegues sin interrumpir a nadie.</p></div>
+          <div><strong>Facturación electrónica</strong><p>FEL de la SAT integrada al flujo de venta, notas de crédito e impresión.</p></div>
+          <div><strong>Comercio conectado</strong><p>Inventario único para la tienda física y la tienda en línea, con pedidos y pagos.</p></div>
+          <div><strong>Integraciones</strong><p>WhatsApp, Meta Ads y Pixel, notificaciones push y pasarelas de pago.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="wrap">
+        <h2>Stack</h2>
+        <p class="section-intro">Herramientas con las que construyo y despliego.</p>
+        <div class="stack">
+          <span>.NET / C#</span><span>Angular</span><span>React</span><span>TypeScript</span><span>Go</span>
+          <span>Node.js</span><span>Astro</span><span>PostgreSQL</span><span>Docker</span><span>GitHub Actions</span>
+          <span>Nginx</span><span>Firebase</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="wrap">
+      <span>© 2026 Abner Jacinto · Quantika · Guatemala</span>
+      <nav aria-label="Enlaces">
+        <a href="https://cloudshop.gt">cloudshop.gt</a>
+        <a href="https://medica.gt">medica.gt</a>
+        <a href="https://www.linkedin.com/company/quantikapos/">LinkedIn</a>
+        <a href="https://www.facebook.com/QuantikaPOS">Facebook</a>
+        <a href="https://github.com/abnerjacinto">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
